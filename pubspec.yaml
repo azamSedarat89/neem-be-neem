@@ -1,0 +1,19 @@
+name: neem_be_neem
+description: Expense management app for Nahid and Zahra
+
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: any
+  cloud_firestore: any
+  firebase_storage: any
+  image_picker: any
+  crypto: any
+
+flutter:
+  uses-material-design: true
